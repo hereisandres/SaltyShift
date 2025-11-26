@@ -1,0 +1,16 @@
+:root {
+}
+
+.body-text {
+    align-items: auto;
+    align-content: auto;
+    -unity-text-align: upper-left;
+    text-overflow: clip;
+    font-size: 130%;
+    justify-content: flex-start;
+    align-self: auto;
+    width: auto;
+    flex-direction: column;
+    -unity-font-style: normal;
+    white-space: normal;
+}

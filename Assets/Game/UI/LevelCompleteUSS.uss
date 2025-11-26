@@ -1,0 +1,102 @@
+.PopupTitle {
+    -unity-font-definition: url("project://database/Assets/TextMesh%20Pro/Fonts/Luckiest_Guy/LuckiestGuy-Regular.ttf?fileID=12800000&guid=f6003a7f29e1b6e4f92d5a2c2cc0a067&type=3#LuckiestGuy-Regular");
+    font-size: 880%;
+    top: 9%;
+    background-color: rgba(0, 0, 0, 0);
+    color: rgb(192, 112, 0);
+    text-shadow: 4px 4px 0 rgb(0, 0, 0);
+    -unity-text-outline-width: 0;
+}
+
+.StarContainer {
+    background-image: url("project://database/Assets/Game/Textures/Sprite/2d_ui/icons/_0047_star_out.png?fileID=2800000&guid=f85ee9247722e5a40a70ccb72f50de2b&type=3#_0047_star_out");
+    width: 204.4px;
+    height: 178.5px;
+}
+
+.PopupButton {
+    width: 164.5px;
+    height: 152.5px;
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("project://database/Assets/Game/Textures/Sprite/2d_ui/icons/_0024_square_button_red-copy-2.png?fileID=2800000&guid=103d868b85f472e41b4f399da738d2eb&type=3#_0024_square_button_red-copy-2");
+    align-items: center;
+    justify-content: space-between;
+    align-self: auto;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 17px;
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
+}
+
+.star-empty {
+    background-image: url("project://database/Assets/Game/Textures/Sprite/2d_ui/icons/_0047_star_out.png?fileID=21300000&guid=f85ee9247722e5a40a70ccb72f50de2b&type=3#_0047_star_out");
+    transition-property: scale, opacity, -unity-background-image-tint-color;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-out;
+    scale: 1;
+    opacity: 1;
+}
+
+.star-filled {
+    background-image: url("project://database/Assets/Game/Textures/Sprite/2d_ui/icons/_0046_star.png?fileID=21300000&guid=e30745774c6270d45b064e4153d6616e&type=3#_0046_star");
+    transition-property: scale, opacity, -unity-background-image-tint-color;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-out;
+    scale: 1;
+    opacity: 1;
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+}
+
+.star-animating {
+    -unity-background-image-tint-color: rgb(255, 230, 150);
+}
+
+.fade-in {
+    opacity: 1;
+    transition-property: opacity;
+    transition-duration: 0.5s;
+    transition-timing-function: ease-out;
+}
+
+.fade-in-start {
+    opacity: 0;
+}
+
+.PopupButton:hover {
+    scale: 1.05;
+    transition-property: scale;
+    transition-duration: 0.15s;
+    transition-timing-function: ease-out;
+}
+
+.PopupButton:active {
+    scale: 0.95;
+    transition-property: scale;
+    transition-duration: 0.1s;
+    transition-timing-function: ease-out;
+}
+
+.PopupPanel {
+    flex-grow: 1;
+    background-image: url("project://database/Assets/Game/Textures/Sprite/2d_ui/icons/_0007_popup.png?fileID=2800000&guid=06533b82deea1cc4aa756528553ad79d&type=3#_0007_popup");
+    background-size: 100% 100%;
+    width: 37.5%;
+    height: 74%;
+    position: absolute;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    top: 12.96%;
+    align-self: center;
+    align-content: auto;
+    align-items: center;
+    flex-wrap: nowrap;
+    max-width: 938px;
+    max-height: 1042px;
+    min-width: 467.5px;
+    min-height: 512px;
+}

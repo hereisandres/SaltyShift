@@ -1,0 +1,45 @@
+# Standard Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# IDE
+/*.csproj
+/*.unityproj
+/*.sln
+/*.suo
+/*.user
+/*.userprefs
+/*.pidb
+/*.booproj
+/*.svd
+/*.pdb
+/*.mdb
+/*.opendb
+/*.VC.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Assets Exclusion Rules
+/Assets/**/*
+
+# keep directories
+!/Assets/**/
+
+# Unignore everything in the Game directory
+!/Assets/Game/**
+
+# Unignore the placeholder files and their meta files
+!/Assets/**/empty
+
+# Keep meta files for the top-level folders in Assets
+!/Assets/*.meta
+
+_Builds/
+.vscode/

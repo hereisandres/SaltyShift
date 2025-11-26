@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 9f67002bd5416e044b5ceb5fe6714c00
+timeCreated: 1586097390
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 167658
+  packageName: Environment Pack - Animation Assets
+  packageVersion: 1.0
+  assetPath: Assets/Assets/Environment Pack/Back Garden/Prefabs/Pineapple_01.prefab
+  uploadId: 365954
